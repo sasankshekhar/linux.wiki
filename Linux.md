@@ -22,11 +22,11 @@ sadf : System Activity Data Formatter
 Syntax :  
 `sadf [options] [data-file]`  
 Most frequently used options are as below,  
--d: Display detailed data for each activity, useful for database
--j: Display data in JSON format.
--x: Display extended statistics.
--P: Show statistics for a specific CPU.
--u: Display data in an output format suitable for Unix pipe processing.
+-d: Display detailed data for each activity, useful for database  
+-j: Display data in JSON format.  
+-x: Display extended statistics.  
+-P: Show statistics for a specific CPU.  
+-u: Display data in an output format suitable for Unix pipe processing.  
 
 Couple of Examples to get the system activity using sadf,  
 ```
