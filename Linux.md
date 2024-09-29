@@ -1,9 +1,9 @@
 Welcome to the linux (RHEL 9.4) wiki!  
 
-* Install Development tools for virtual box setup for seamless use of mouse and keyboard   
+### Install Development tools for virtual box setup for seamless use of mouse and keyboard   
 `dnf group install -y "Development tools"`  
 `dnf install -y elfutils-libelf-devel`  
-* Get System Statistics  
+### Get System Statistics  
 `dnf install -y sysstat` <Install sysstat if not already there>  
 `systemctl start sysstat` <Start the service sysstat>  
 `systemctl enable sysstat` <To make the service sysstat persistent>  
