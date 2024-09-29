@@ -9,9 +9,9 @@ Welcome to the linux (RHEL 9.4) wiki!
 `systemctl enable sysstat` <To make the service sysstat persistent>  
 > [!Note]
 > sysstat Log Directory /var/log/sa
-> By default data written frequency every 10 min
+> By default data written frequency every 10 min  
 > Configuration files  
-  - /usr/lib/systemd/system/sysstat-collect.timer  
-  - /etc/sysconfig/sysstat
+>  - /usr/lib/systemd/system/sysstat-collect.timer  
+>  - /etc/sysconfig/sysstat
 
 
