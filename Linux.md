@@ -75,6 +75,9 @@ Use the below command to install the legacy network tools
 Below are the 3 types of hostname used in Linux  
 1. Static: Host name stored in /etc/hostname file  
 2. Transient: Host name is a dynamic name used by kernel. By default it is set to /etc/hostname value during the system startup , but can be changed manually by any user or service like DHCP or DNS.  
-3. Pretty: Free form UTF string presented to the user
+3. Pretty: Free form UTF string presented to the user  
+
+To reload the network static configuration, after making any changes use the below command,  
+`nmcli connection reload`
 
 
