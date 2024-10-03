@@ -67,8 +67,14 @@ Example : enp0s3 = en(Ethernet device), p0(PCI bus 0), s3(slot 3)
 ![image](https://github.com/user-attachments/assets/af500df7-4854-40ec-8aa5-53b01e6a31a7)
 
 Use the below command to install the legacy network tools  
-`sudo dnf install -y net-tools`
-`sudo dnf install -y iproute`
+`sudo dnf install -y net-tools`  
+`sudo dnf install -y iproute`  
 
+
+**System Hostname**  
+Below are the 3 types of hostname used in Linux  
+1. Static: Host name stored in /etc/hostname file  
+2. Transient: Host name is a dynamic name used by kernel. By default it is set to /etc/hostname value during the system startup , but can be changed manually by any user or service like DHCP or DNS.  
+3. Pretty: Free form UTF string presented to the user
 
 
