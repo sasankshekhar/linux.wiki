@@ -35,7 +35,7 @@ sadf -s 00:00:00 -e 23:59:59 /var/log/sa/sa29 -- -u 2 5 #Using sar options with 
 ```
 
 ### Network Services  
-* Consistent Network Device Naming  
+**Consistent Network Device Naming**  
 In enterprise Linux network device naming is handled by udev, which by default assigns names based on   
 > Firmware  
 > Topology  
@@ -52,6 +52,7 @@ Systemd Network Types
 * en = Ethernet
 * wl = Wireless
 * ww = Wireless Wide Area Network  
+ 
 Systemd Network Locations  
 * o = onboard device
 * s = PCI hotplug
@@ -60,8 +61,14 @@ Systemd Network Locations
 * p = PCI bus Number
 * s = Slot number  
 
-enp0s3 = en(Ethernet device), p0(PCI bus 0), s3(slot 3)
+Example : enp0s3 = en(Ethernet device), p0(PCI bus 0), s3(slot 3)  
 
+**Network Tools**  
+![image](https://github.com/user-attachments/assets/af500df7-4854-40ec-8aa5-53b01e6a31a7)
+
+Use the below command to install the legacy network tools  
+`sudo dnf install -y net-tools`
+`sudo dnf install -y iproute`
 
 
 
