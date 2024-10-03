@@ -34,6 +34,36 @@ sadf -s 00:00:00 -e 23:59:59 /var/log/sa/sa29
 sadf -s 00:00:00 -e 23:59:59 /var/log/sa/sa29 -- -u 2 5 #Using sar options with sadf
 ```
 
+###Network Services  
+* Consistent Network Device Naming  
+In enterprise Linux network device naming is handled by udev, which by default assigns names based on   
+* > Firmware  
+* > Topology  
+* > Location  
+
+Examples: enp0s3 or wlp3s0 
+ 
+udev Name Override Process Manually  
+
+* > /usr/lib/udev/rules.d/60-net.rules  
+* > /etc/sysconfig/network-scripts/ifcfg-suffix
+
+Systemd Network Types  
+* en = Ethernet
+* wl = Wireless
+* ww = Wireless Wide Area Network
+Systemd Network Locations  
+* o = onboard device
+* s = PCI hotplug
+* x = MAC address
+* P = PCI domain
+* p = PCI bus Number
+* s = Slot number  
+
+enp0s3 = en(Ethernet device),  
+         p0(PCI bus 0),   
+         s3(slot 3)
+
 
 
 
